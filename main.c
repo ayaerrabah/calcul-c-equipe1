@@ -4,6 +4,10 @@ int produit(int a, int b) {
     return a * b;
 }
 
+float moyenne(int a, int b) {
+    return (a + b) / 2.0;
+    
+}
 int main() {
     int a, b;
     printf("Projet collaboratif\n");
